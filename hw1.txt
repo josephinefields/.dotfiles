@@ -1,0 +1,43 @@
+https://github.com/josephinefields/.dotfiles
+
+This assignment definitely helped me get more comfortable using Git and GitHub. Before this, I mostly used GitHub on the website and with the Eclipse 
+IDE, so learning how to set up a repository and use Git commands in the terminal was new for me. I ended up learning how to create a repository, 
+connect it to my computer using SSH keys, and push files to GitHub.
+
+One of the harder parts for me was setting up the SSH key and making sure everything was connected correctly. I kept messing up some of the steps,
+especially when working in the .ssh folder and editing the configuration files. At first, I also ran into some issues with commands not working 
+because I was in the wrong terminal environment, but I fixed it by double checking where I was in the directory structure. 
+
+I also learned how 
+important it is to keep track of commands and understand what each Git step is doing. Commands like git add, git commit, and git push made more
+sense after actually using them in a real project. It was helpful to see how my local files were uploaded and stored in my GitHub
+repository.
+
+
+
+List of commands used in section 4:
+
+1  cd ~
+2  mkdir .dotfiles
+3  cd .dotfiles
+4  touch README.md .nanorc
+5  nano README.md
+6  nano .nanorc
+7  cp .nanorc ~
+8  git init
+9  git add --all
+10  git config --global user.email "josiefields2106@gmail.com"
+11  git config --global user.name "josephinefields"
+12  git commit -m "INIT commit"
+13  git branch -M main
+14  git remote add origin git@github.com:josephinefields/.dotfiles
+15  git push -u origin main
+
+Sources Used:
+
+- https://docs.github.com/en/authentication/connecting-to-github-with-ssh/
+adding-a-new-ssh-key-to-your-github-account
+
+- https://github.com/s7117/.dotfiles
+
+- https://help.ubuntu.com/community/UsingTheTerminal
